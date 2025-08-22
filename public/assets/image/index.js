@@ -1,0 +1,1 @@
+import background from '../public/v1.png';
